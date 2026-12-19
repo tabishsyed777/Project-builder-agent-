@@ -66,3 +66,42 @@ Forge never runs a task just because a model suggested it. A task must be submit
 ## License
 
 See [LICENSE](LICENSE).
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["Project-builder-agent-"]
+    root --> n0["index.html: Web application entry page"]
+    root --> n1["server.py: Server entrypoint"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `Project-builder-agent-` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 5 |
+| **Primary Languages** | Python (1), HTML (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `index.html` | File | 1 | Web application entry page |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+| `server.py` | File | 1 | Server entrypoint |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
